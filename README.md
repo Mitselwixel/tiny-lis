@@ -1,25 +1,30 @@
-# Tiny LIS
+# Tiny LIS — Shortest Python Subsequence
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![repo](https://img.shields.io/badge/repo-Mitselwixel%2Ftiny--lis-green)
-![python](https://img.shields.io/badge/python-3-yellow)
+![Python](https://img.shields.io/badge/Python-3-blue)
+![Size](https://img.shields.io/badge/main.py-199%20bytes-green)
+![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)
 
-Bounty slug: `u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817`
+Entry for make.fun bounty `u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817`.
+Repository: `Mitselwixel/tiny-lis`.
 
-Repository: `Mitselwixel/tiny-lis`
+## What it does
 
-A tiny Python program that computes the length of the longest
-increasing subsequence for each sequence in the input file.
+Reads the input file under `/input/`, takes every second line starting from the
+third line as a space-separated integer sequence, computes the length of the
+longest strictly increasing subsequence (LIS) for each sequence using the
+patience / bisect method, and appends each length to the corresponding
+`.out` file under `/output/`.
 
-## Run
+## Run instructions
 
-Place a single input file under `/input/`, then run:
+Place the input file in `/input/`, ensure `/output/` exists, then run:
 
 ```sh
 python3 main.py
 ```
 
-Results are appended to the corresponding `.out` file under `/output/`,
-one length per sequence.
+The result for each sequence is written, one length per line, to the output
+file derived from the input filename.
 
-Note: standard library only; no dependencies to install.
+Note: `main.py` is a compact 199-byte implementation with no trailing newline,
+written specifically for this bounty entry.
